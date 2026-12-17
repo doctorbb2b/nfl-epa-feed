@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz",
-  "generated_at_utc": "2026-12-16T16:52:03.252985+00:00",
+  "generated_at_utc": "2026-12-17T11:49:21.327853+00:00",
   "team_rows": 416,
   "games": 208,
   "latest_game_date": "2026-12-14"
